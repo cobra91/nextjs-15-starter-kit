@@ -1,0 +1,14 @@
+Based on the ARCHI and PRD documents, this task involves setting up the foundational infrastructure for the Next.js Starter Kit application. The architecture specifies Next.js 15 with App Router, TypeScript, Tailwind CSS, and a Prisma PostgreSQL backend.
+
+Based on the ARCHI and PRD documents, this task involves setting up the foundational infrastructure for the CostFlow application. The architecture specifies Next.js 15 with App Router, TypeScript, Tailwind CSS, and a Prisma PostgreSQL backend.
+
+Key requirements:
+1. Initialize Next.js 15 project with TypeScript and Tailwind CSS
+2. Configure Prisma with PostgreSQL database schema
+3. Set up Docker configuration for Coolify deployment
+4. Install all necessary dependencies including NextAuth v5, Zustand, and required packages
+5. Configure environment variables and initial project structure
+
+The ARCHI document outlines specific technical stack requirements and data models that need to be implemented in this phase. This setup is critical for Phase 1 development and must be completed before authentication and API implementation can begin.
+
+Focus on creating a solid foundation that follows the architectural patterns specified in the ARCHI document, particularly the data models for User, Project, ApiKey, Cost, Alert, Subscription, and Log entities.

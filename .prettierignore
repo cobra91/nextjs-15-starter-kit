@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.vscode
+coverage
+dist
+build
+temp
+cache
+*.log
+*.md
+*.json
+.idea
+pnpm-lock.yaml

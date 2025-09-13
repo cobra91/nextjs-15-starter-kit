@@ -1,0 +1,210 @@
+{
+  "hero": {
+    "title": "hero.title",
+    "subtitle": "hero.subtitle",
+    "description": "hero.description",
+    "version": "v1.0.0"
+  },
+  "pricing": {
+    "selfHosted": {
+      "title": "pricing.selfHosted.title",
+      "description": "pricing.selfHosted.description"
+    },
+    "cloudHosted": {
+      "title": "pricing.cloudHosted.title",
+      "description": "pricing.cloudHosted.description"
+    }
+  },
+  "features": {
+    "openaiSupport": {
+      "title": "features.openaiSupport.title",
+      "description": "features.openaiSupport.description"
+    },
+    "userTracking": {
+      "title": "features.userTracking.title",
+      "description": "features.userTracking.description"
+    },
+    "adminDashboard": {
+      "title": "features.adminDashboard.title",
+      "description": "features.adminDashboard.description"
+    },
+    "easyIntegration": {
+      "title": "features.easyIntegration.title",
+      "description": "features.easyIntegration.description"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "copy": "Copy",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "filter": "Filter",
+    "settings": "Settings",
+    "help": "Help",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "language": "Language"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Name",
+    "forgotPassword": "Forgot Password?",
+    "continueWith": "Continue with {provider}",
+    "placeholders": {
+      "email": "you@example.com",
+      "password": "Enter your password...",
+      "name": "Enter your name..."
+    },
+    "status": {
+      "loading": "Loading...",
+      "welcome": "Welcome",
+      "signOut": "Sign Out",
+      "signIn": "Sign In",
+      "signUp": "Sign Up"
+    }
+  },
+  "errors": {
+    "general": {
+      "title": "Error",
+      "message": "Something went wrong. Please try again."
+    },
+    "network": {
+      "title": "Network Error",
+      "message": "Unable to connect to the server. Please check your internet connection."
+    },
+    "rateLimit": {
+      "title": "Rate Limited",
+      "message": "Too many requests. Please wait before trying again."
+    }
+  },
+  "footer": {
+    "copyright": "© {year} NextJS Starter Kit. All rights reserved.",
+    "description": "footer.description",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "contact": "Contact Us",
+      "github": "GitHub",
+      "twitter": "Twitter"
+    }
+  },
+  "ui": {
+    "aria": {
+    "switchLanguage": "switch Language"
+    }
+  },
+  "languageSwitcher": {
+    "english": "English",
+    "french": "French",
+    "spanish": "Español"
+  },
+  "about": {
+    "title": "About NextJS Starter Kit",
+    "subtitle": "subtitle",
+    "mission": {
+      "title": "Our Mission",
+      "description": "Why we exist",
+      "content": "NextJS Starter Kit was created to help developers and businesses build modern web applications. We believe that transparency in resource usage is essential for sustainable growth."
+    },
+    "why": {
+      "title": "Why NextJS Starter Kit?",
+      "description": "The benefits of our solution",
+      "features": {
+        "tracking": "Real-time data tracking",
+        "optimization": "Performance optimization",
+        "integration": "Easy integration with your existing tools",
+        "alerts": "Custom alerts for cost thresholds"
+      }
+    },
+    "team": {
+      "title": "Our Team",
+      "description": "The people behind NextJS Starter Kit",
+      "content": "Our team consists of developers passionate about cost optimization and API efficiency. We have extensive experience in SaaS development and infrastructure management."
+    },
+    "contact": {
+      "title": "Contact Us",
+      "description": "We're here to help",
+      "buttons": {
+        "contact": "Contact Us",
+        "documentation": "Documentation"
+      }
+    }
+  },
+  "docs": {
+    "title": "Documentation",
+    "subtitle": "Complete guides for using NextJS Starter Kit",
+    "gettingStarted": {
+      "title": "Getting Started",
+      "description": "First steps with NextJS Starter Kit",
+      "installation": "Installation",
+      "configuration": "Configuration",
+      "firstSteps": "First Steps"
+    },
+    "api": {
+      "title": "API Reference",
+      "description": "Complete API documentation",
+      "authentication": "Authentication",
+      "endpoints": "Endpoints",
+      "rateLimiting": "Rate Limiting"
+    },
+    "integrations": {
+      "title": "Integrations",
+      "description": "Connect NextJS Starter Kit to your tools",
+      "openai": "OpenAI",
+      "claude": "Claude",
+      "middleware": "Middleware"
+    },
+    "troubleshooting": {
+      "title": "Troubleshooting",
+      "description": "Solving common issues",
+      "commonIssues": "Common Issues",
+      "errorCodes": "Error Codes",
+      "performance": "Performance"
+    },
+    "comingSoon": "Coming soon"
+  },
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "docs": "Documentation",
+    "contact": "Contact",
+    "auth": {
+      "signIn": "Sign In",
+      "signUp": "Sign Up",
+      "signOut": "Sign Out"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to help",
+    "form": {
+      "title": "Contact Form",
+      "description": "Send us a message",
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send"
+    },
+    "info": {
+      "title": "Contact Information",
+      "description": "Other ways to reach us",
+      "email": "Email",
+      "responseTime": "Response Time",
+      "responseTimeValue": "24-48 hours",
+      "languages": "Supported Languages",
+      "languagesValue": "English, French, Spanish"
+    },
+    "comingSoon": "Coming soon"
+  }
+}

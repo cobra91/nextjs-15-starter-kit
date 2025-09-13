@@ -1,0 +1,148 @@
+---
+description: Modern React and Next.js best practices for 2025 development
+globs: ["**/*.{js,jsx,ts,tsx}", "**/app/**/*", "**/pages/**/*"]
+alwaysApply: true
+---
+
+# React and Next.js 2025 Best Practices
+
+## General rules
+
+- Follow the "Don't make me wait" principle - eliminate delays in data loading, page rendering, and layout shifts
+- Prioritize user experience and performance in all development decisions
+- Use React's built-in capabilities before reaching for external libraries
+- Choose the appropriate rendering strategy (SSG, SSR, CSR, ISR) based on your specific use case
+  SSR is when you don't have to do any work because the server gives you all the food for free.
+  CSR is when you have to go to the grocery store, buy all ingredients, go home, figure out how to cook, etc.
+  SSG is like going to a buffet and food is always there. The server comes and tops up the food when the food runs out.
+  ISR means that food is always in the buffet, but at a particular interval of time, the server is going to make sure the food is hot and fresh. This means that content is regenerated or re-updated.
+- Implement proper error boundaries and error handling throughout the application
+
+## syntax-and-formatting
+
+- Use consistent naming conventions for components, hooks, and utilities
+- Implement proper file and folder structure organization
+- Follow React naming conventions (PascalCase for components, camelCase for functions and variables)
+- Use descriptive and meaningful names for components and functions
+- Organize imports in a consistent order (React imports first, then third-party, then local imports)
+
+## typescript-usage
+
+- Use TypeScript for all React and Next.js projects in 2025
+- Define proper interfaces for props, state, and API responses
+- Leverage TypeScript's strict mode for better type safety
+- Use generic types for reusable components and hooks
+- Implement proper typing for Next.js specific features (getServerSideProps, getStaticProps, etc.)
+
+## ui-and-styling
+
+- Use semantic HTML elements with meaningful names
+- Implement ARIA attributes carefully - avoid redundancy since many elements have built-in accessibility features
+- Target AA accessibility compliance as the standard
+- Test with keyboard navigation and screen readers for assistive technology compatibility
+- Conduct user testing including users who rely on assistive technologies
+- Integrate accessibility linters in your development workflow
+- Implement responsive design patterns using modern CSS techniques
+
+## performance-optimization
+
+- Implement code splitting to reduce initial bundle sizes
+- Use intelligent caching strategies for data and static assets
+- Leverage Server Actions for efficient data operations
+- Optimize images using Next.js Image component with proper sizing and formats
+- Implement lazy loading for components and routes
+- Use React.memo, useMemo, and useCallback judiciously to prevent unnecessary re-renders
+- Minimize layout shifts and implement proper loading states
+- Optimize Core Web Vitals (LCP, FID, CLS)
+
+## key-conventions
+
+- Keep States Close to Components
+// BAD EXAMPLE: State too high in the component tree
+function App() {
+  // state lives too high in the component tree
+  const [searchTerm, setSearchTerm] = useState("");
+  const [selectedItem, setSelectedItem] = useState(null);
+
+  return (
+    <div className="app">
+      <Header /> // re-renders when state changes
+      <Sidebar /> // re-renders when state changes
+      <MainContent 
+        searchTerm={searchTerm} 
+        setSearchTerm={setSearchTerm} 
+      />
+    </div>
+  );
+}
+// GOOD EXAMPLE: State colocated with the component that uses it
+
+// Main Component
+function MainComponent() {
+  // Search State is now moved to the Components that Need it
+  const [searchTerm, setSearchTerm] = useState("");
+  const [isSearchFocused, setIsSearchFocused] = useState(null);
+
+  return (
+    <div className="main-content">
+      <SearchBar
+        searchTerm={searchTerm}
+        setSearchTerm={setSearchTerm}
+        isSearchFocused={isSearchFocused}
+        setIsSearchFocused={setIsSearchFocused}
+      />
+      <SearchResults searchTerm={searchTerm} />
+    </div>
+  );
+}
+
+// App component
+function App() {
+  return (
+    <div className="app">
+      <Header />
+      <Sidebar />
+      <MainContent />
+      <Footer />
+    </div>
+  );
+}
+- Manage Dependencies or States Granularly
+function UserProfileBad({ userId }) {
+  // Bad: dependency on the entire user object
+
+  const [user, setUser] = useState(null);
+
+  useEffect(() => {
+    // fetch the entire user object
+    fetchUserData(userId).then((userData) => {
+      setUser(userData);
+    });
+  }, [userId]);
+}
+// GOOD PRACTICE: Granular state and selectors
+function UserProfileGood({ userId }) {
+  // Split state into meaningful pieces
+  const [userName, setUserName] = useState("");
+  const [userStats, setUserStats] = useState(null);
+  const [activities, setActivities] = useState([]);
+  const [friends, setFriends] = useState([]);
+    
+  useEffect(() => {
+    // Fetch only what's needed or extract specific pieces from resp
+    fetchUserData(userId).then((userData) => {
+      setUserName(userData.name);
+      setUserStats(userData.stats);
+      setActivities(userData.recentActivities);
+      setFriends(userData.friends);
+    });
+  }, [userId]);
+}
+- One Source of Truth
+- Use built-in React hooks (useState, useEffect, useContext) before external state management libraries
+- Implement proper data fetching patterns using React Server Components where appropriate
+- Create reusable custom hooks for common functionality
+- Follow the principle of composition over inheritance
+- Implement proper component lifecycle management
+- Use React Suspense for handling loading states
+- Maintain separation of concerns between UI components and business logic

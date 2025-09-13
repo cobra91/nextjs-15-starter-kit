@@ -1,0 +1,16 @@
+Authentication System Implementation
+
+This task focuses on implementing the complete authentication system as specified in the ARCHI document. The PRD indicates that users need to manage their NextJS Starter Kit accounts with robust authentication to protect sensitive data.
+
+Requirements:
+1. Implement NextAuth v5 with OAuth providers (Google, GitHub)
+2. Add email/password authentication with proper security measures
+3. Implement email verification flow for account activation
+4. Create secure password hashing and session management
+5. Build authentication API routes (/api/auth/*)
+6. Set up proper middleware for route protection
+7. Integrate authentication with the existing Prisma User model
+
+The ARCHI document specifies that authentication is foundational for Phase 1 and enables the multi-tenant architecture where users can manage multiple SaaS projects. This authentication system must be secure and user-friendly to support the target audience of SaaS founders who may not be security experts.
+
+Focus on creating a seamless authentication experience that supports the PRD's goal of making the tool accessible to technical founders while maintaining enterprise-level security.

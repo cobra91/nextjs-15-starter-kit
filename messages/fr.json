@@ -1,0 +1,210 @@
+{
+  "hero": {
+    "title": "hero.title",
+    "subtitle": "hero.subtitle",
+    "description": "hero.description",
+    "version": "v1.0.0"
+  },
+  "pricing": {
+    "selfHosted": {
+      "title": "pricing.selfHosted.title",
+      "description": "pricing.selfHosted.description"
+    },
+    "cloudHosted": {
+      "title": "pricing.cloudHosted.title",
+      "description": "pricing.cloudHosted.description"
+    }
+  },
+  "features": {
+    "openaiSupport": {
+      "title": "features.openaiSupport.title",
+      "description": "features.openaiSupport.description"
+    },
+    "userTracking": {
+      "title": "features.userTracking.title",
+      "description": "features.userTracking.description"
+    },
+    "adminDashboard": {
+      "title": "features.adminDashboard.title",
+      "description": "features.adminDashboard.description"
+    },
+    "easyIntegration": {
+      "title": "features.easyIntegration.title",
+      "description": "features.easyIntegration.description"
+    }
+  },
+  "common": {
+    "loading": "Chargement...",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "copy": "Copier",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "settings": "Paramètres",
+    "help": "Aide",
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "language": "Langue"
+  },
+  "auth": {
+    "email": "Email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "name": "Nom",
+    "forgotPassword": "Mot de passe oublié ?",
+    "continueWith": "Continuer avec {provider}",
+    "placeholders": {
+      "email": "vous@example.com",
+      "password": "Entrez votre mot de passe...",
+      "name": "Entrez votre nom..."
+    },
+    "status": {
+      "loading": "Chargement...",
+      "welcome": "Bienvenue",
+      "signOut": "Se déconnecter",
+      "signIn": "Se connecter",
+      "signUp": "S'inscrire"
+    }
+  },
+  "errors": {
+    "general": {
+      "title": "Erreur",
+      "message": "Quelque chose s'est mal passé. Veuillez réessayer."
+    },
+    "network": {
+      "title": "Erreur Réseau",
+      "message": "Impossible de se connecter au serveur. Vérifiez votre connexion internet."
+    },
+    "rateLimit": {
+      "title": "Limitation de Débit",
+      "message": "Trop de requêtes. Veuillez attendre avant de réessayer."
+    }
+  },
+  "footer": {
+    "copyright": "© {year} NextJS Starter Kit. Tous droits réservés.",
+    "description": "footer.description",
+    "links": {
+      "privacy": "Politique de confidentialité",
+      "terms": "Conditions d'utilisation",
+      "contact": "Nous contacter",
+      "github": "GitHub",
+      "twitter": "Twitter"
+    }
+  },
+  "ui": {
+    "aria": {
+      "switchLanguage": "Changer de langue"
+    }
+  },
+  "languageSwitcher": {
+    "english": "Anglais",
+    "french": "Français",
+    "spanish": "Espagnol"
+  },
+  "about": {
+    "title": "À propos de NextJS Starter Kit",
+    "subtitle": "Découvrez notre mission et notre vision pour le ",
+    "mission": {
+      "title": "Notre Mission",
+      "description": "Pourquoi nous existons",
+      "content": "NextJS Starter Kit a été créé pour aider les développeurs et les entreprises à construire des applications web modernes. Nous croyons que la transparence dans l'utilisation des ressources est essentielle pour une croissance durable."
+    },
+    "why": {
+      "title": "Pourquoi NextJS Starter Kit ?",
+      "description": "Les avantages de notre solution",
+      "features": {
+        "tracking": "Suivi en temps réel des données",
+        "optimization": "Optimisation des performances",
+        "integration": "Intégration facile avec vos outils existants",
+        "alerts": "Alertes personnalisées"
+      }
+    },
+    "team": {
+      "title": "Notre Équipe",
+      "description": "Les personnes derrière NextJS Starter Kit",
+      "content": "Notre équipe est composée de développeurs passionnés par le développement web et l'optimisation des performances. Nous avons une expérience approfondie dans le développement SaaS et la gestion des infrastructures."
+    },
+    "contact": {
+      "title": "Contactez-nous",
+      "description": "Nous sommes là pour vous aider",
+      "buttons": {
+        "contact": "Nous Contacter",
+        "documentation": "Documentation"
+      }
+    }
+  },
+  "docs": {
+    "title": "Documentation",
+    "subtitle": "Guides complets pour utiliser NextJS Starter Kit",
+    "gettingStarted": {
+      "title": "Commencer",
+      "description": "Premiers pas avec NextJS Starter Kit",
+      "installation": "Installation",
+      "configuration": "Configuration",
+      "firstSteps": "Premiers pas"
+    },
+    "api": {
+      "title": "API Reference",
+      "description": "Documentation complète de l'API",
+      "authentication": "Authentification",
+      "endpoints": "Endpoints",
+      "rateLimiting": "Limitation de débit"
+    },
+    "integrations": {
+      "title": "Intégrations",
+      "description": "Connectez NextJS Starter Kit à vos outils",
+      "openai": "OpenAI",
+      "claude": "Claude",
+      "middleware": "Middleware"
+    },
+    "troubleshooting": {
+      "title": "Dépannage",
+      "description": "Résolution des problèmes courants",
+      "commonIssues": "Problèmes courants",
+      "errorCodes": "Codes d'erreur",
+      "performance": "Performance"
+    },
+    "comingSoon": "Bientôt disponible"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "docs": "Documentation",
+    "contact": "Contact",
+    "auth": {
+      "signIn": "Se connecter",
+      "signUp": "S'inscrire",
+      "signOut": "Se déconnecter"
+    }
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Nous sommes là pour vous aider",
+    "form": {
+      "title": "Formulaire de contact",
+      "description": "Envoyez-nous un message",
+      "name": "Nom",
+      "email": "Email",
+      "subject": "Sujet",
+      "message": "Message",
+      "submit": "Envoyer"
+    },
+    "info": {
+      "title": "Informations de contact",
+      "description": "Autres façons de nous contacter",
+      "email": "Email",
+      "responseTime": "Temps de réponse",
+      "responseTimeValue": "24-48 heures",
+      "languages": "Langues supportées",
+      "languagesValue": "Français, Anglais, Espagnol"
+    },
+    "comingSoon": "Bientôt disponible"
+  }
+}
